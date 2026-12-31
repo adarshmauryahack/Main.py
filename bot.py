@@ -13,7 +13,7 @@ from telegram.ext import (
     filters,
 )
 
-BOT_TOKEN = os.environ["9095540947:AAGBKkPuHqqcufY2g_OtRfXBVm8C1W-mO74"]
+BOT_TOKEN = os.environ["BOT_TOKEN"]
 
 BASE_URL = "https://proxyearth.site/"
 
